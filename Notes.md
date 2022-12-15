@@ -7,7 +7,7 @@
 ## Compiler
 * compile modern language features and additional syntax like JSX or type annotations for the browsers
 * Popular compilers: [Babel](https://babeljs.io/), [TypeScript](https://www.typescriptlang.org/), [swc.](https://swc.rs/)
-** https://create-react-app.dev/docs/adding-typescript/
+  * https://create-react-app.dev/docs/adding-typescript/
 
 ## Bundler
 * write modular code and bundle it together into small packages to optimize load time. 
