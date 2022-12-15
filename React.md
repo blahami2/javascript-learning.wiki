@@ -21,3 +21,6 @@ function App() {
 export default App;
 ```
 * `export default App;` - `App` function is imported by default when the whole file is imported via `import App from './App.js';`, see more details here [import-export | javascript.info](https://javascript.info/import-export)
+
+# Sources
+- [Quick Start | Learn | reactjs](https://beta.reactjs.org/learn)
